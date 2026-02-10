@@ -1,7 +1,7 @@
 # FE-SPH-GPU
 
 ## Experimental-numerical investigation of force-controlled friction extrusion process via feedback-controlled simulation
-![SPH_FS](./img/SPH_Smoothed_particles_hydrodynamic_Friction_extrusion.png)
+![SPH_FS](./img/SPH_Smoothed_particles_hydrodynamic_Friction_extrusion_model.png)
 
 
 ## Installation
