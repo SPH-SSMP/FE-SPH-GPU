@@ -87,6 +87,16 @@ squeue
 ```
 scancel jobid
 ```
+## PID controller parameters
+To tune the PID controller, edit `src/leap_frog.cu` at the constructor initialization line for `pid_extrusion` (around line 254):
+```cpp
+pid_extrusion(Kp, Ki, Kd, dt_control, vel_min, vel_max, "Results_summary/PID_extrusion_log.csv")
+```
+Update the first three values to set the controller gains (`Kp`, `Ki`, `Kd`), and optionally adjust `dt_control`, `vel_min`, and `vel_max` if needed.
+Example:
+```cpp
+pid_extrusion(0.020f, 0.015f, 1.0e-5, dt_control, -0.04, 0.4 * global_Vsf, "Results_summary/PID_extrusion_log.csv")
+```
 
 ## Expected outputs 
 - You can monitor the percentage of completion in the `output.txt` file inside the `build` directory
