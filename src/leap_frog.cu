@@ -240,7 +240,7 @@ void leap_frog::step(particle_gpu *particles, grid_base *g, bool record_forces, 
 
 	update_cp_and_k(particles);
 	force_PID_control(global_time_current * global_Vsf, 19.0e-3, s);
-	update_wz();
+	//update_wz();
 	perform_boundary_conditions(particles, joined_count, joined_mean);
 	perform_boundary_conditions_thermal(particles);
 
